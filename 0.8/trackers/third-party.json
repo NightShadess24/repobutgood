@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T14:42:14.906Z",
+  "generated": "2026-11-29T14:48:19.993Z",
   "appVersion": "0.8",
   "languages": {},
   "hosts": {
@@ -2085,7 +2085,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "bbf6e0638cb905f212ec65daee9fdaa70cba4d1d"
+      "commit": "3fea0ff87f31295b4e6749f1e2c65f055746c404"
     },
     {
       "repo": "kittycatgit/kitty-extensions-0.9",
@@ -2174,7 +2174,7 @@
           "why": "already from Felii"
         }
       ],
-      "commit": "d5e3512d9cf82c93209a74a156ce0b4d029d9824"
+      "commit": "eda56ab8385f8f9ff5b5c0334734359cbc55c903"
     },
     {
       "repo": "feliivk/felii-extensions",
