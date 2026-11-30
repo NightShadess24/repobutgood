@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29T14:34:38.296Z",
+  "generated": "2026-11-30T17:18:09.119Z",
   "appVersion": "0.9",
   "languages": {},
   "hosts": {
@@ -289,7 +289,7 @@
           "why": "18+ (in the NSFW repository)"
         }
       ],
-      "commit": "5a6e90a497ff6651dd8c895037331c7e77c15507"
+      "commit": "a507702e8e8fe6a30c8325b52231209d23ad1c59"
     },
     {
       "repo": "karrot0/KakarotExtension",
@@ -448,7 +448,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "3fea0ff87f31295b4e6749f1e2c65f055746c404"
+      "commit": "15c1a9019c0e84e6d5debff9d71ad1aa6685abbe"
     },
     {
       "repo": "kittycatgit/kitty-extensions-0.9",
@@ -535,7 +535,7 @@
           "why": "in the Stable repository"
         }
       ],
-      "commit": "eda56ab8385f8f9ff5b5c0334734359cbc55c903"
+      "commit": "87549769fcf66d1dfdb449217fa6bce3ae2ef73c"
     },
     {
       "repo": "feliivk/felii-extensions",
@@ -881,7 +881,7 @@
           "why": "already from Elrulia"
         }
       ],
-      "commit": "2026-10-04T21:55:16.073Z"
+      "commit": "2026-11-30T08:47:53.676Z"
     },
     {
       "repo": "HailXD/pb-extensions",
@@ -899,7 +899,7 @@
           "why": "already from Elrulia"
         }
       ],
-      "commit": "2702d6b5ecb1424300a2b2e3f1023c301d816429"
+      "commit": "9658c4958227951a9ed33b63af95b14e0d28853d"
     },
     {
       "repo": "karrot0/kakarotextension0.8",
@@ -1171,7 +1171,7 @@
           "why": "already from Kakarot"
         }
       ],
-      "commit": "94ecb78aef0492db9914b8d5009c9260aeb42790"
+      "commit": "47693858f46265ce89c118610fb88cf7d3f39fc1"
     },
     {
       "repo": "ivanmatthew/ivans-paperback-extensions",
