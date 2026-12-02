@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T17:18:09.119Z",
+  "generated": "2026-12-02T00:11:27.280Z",
   "appVersion": "0.9",
   "languages": {},
   "hosts": {
@@ -448,7 +448,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "15c1a9019c0e84e6d5debff9d71ad1aa6685abbe"
+      "commit": "e57a3680abec90e5c0a05b181a8397fd73e2a4cf"
     },
     {
       "repo": "kittycatgit/kitty-extensions-0.9",
@@ -535,7 +535,7 @@
           "why": "in the Stable repository"
         }
       ],
-      "commit": "87549769fcf66d1dfdb449217fa6bce3ae2ef73c"
+      "commit": "7138701fb445ba3a786a58c9d9fb55e7a085140b"
     },
     {
       "repo": "feliivk/felii-extensions",
@@ -1093,7 +1093,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "2026-11-22T21:48:44.251Z"
+      "commit": "2026-11-30T20:04:47.045Z"
     },
     {
       "repo": "g2asell2019/numby-extensions",
