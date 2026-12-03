@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T00:11:27.280Z",
+  "generated": "2026-12-03T05:31:29.474Z",
   "appVersion": "0.9",
   "languages": {},
   "hosts": {
@@ -289,7 +289,7 @@
           "why": "18+ (in the NSFW repository)"
         }
       ],
-      "commit": "a507702e8e8fe6a30c8325b52231209d23ad1c59"
+      "commit": "890d56a55b2f7aed4418502f93f27665517dee8c"
     },
     {
       "repo": "karrot0/KakarotExtension",
@@ -535,7 +535,7 @@
           "why": "in the Stable repository"
         }
       ],
-      "commit": "7138701fb445ba3a786a58c9d9fb55e7a085140b"
+      "commit": "5acc4721b909f8768adc4ed6604bac090bfbef85"
     },
     {
       "repo": "feliivk/felii-extensions",
@@ -577,6 +577,10 @@
           "why": "not English (in the Languages repository)"
         },
         {
+          "id": "RinkoComics",
+          "why": "in the Stable repository"
+        },
+        {
           "id": "Topcur",
           "why": "not English (in the Languages repository)"
         },
@@ -593,7 +597,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "bc6bf8a64bb61151f91bbfa73c4aeed55912e7aa"
+      "commit": "e77a51173fa7a47ec7c2339c6c4dadea4a1c390f"
     },
     {
       "repo": "xdKinso/kinso-extensions-v0.8",
@@ -749,7 +753,7 @@
           "why": "already from Felii"
         }
       ],
-      "commit": "bc6bf8a64bb61151f91bbfa73c4aeed55912e7aa"
+      "commit": "e77a51173fa7a47ec7c2339c6c4dadea4a1c390f"
     },
     {
       "repo": "PoppingMangoSources/popmango-paperback-sources",
@@ -828,7 +832,7 @@
         },
         {
           "id": "RinkoComics",
-          "why": "in the Stable repository"
+          "why": "already from Felii"
         },
         {
           "id": "RokariComics",
@@ -863,7 +867,7 @@
           "why": "18+ (in the NSFW repository)"
         }
       ],
-      "commit": "666ea90b57f1b16f7ebfe1ed61d98f25d002491d"
+      "commit": "f05867fd3428491a89722c009c7c03fd9f950d3d"
     },
     {
       "repo": "timkuel/PaperBackExtension",
