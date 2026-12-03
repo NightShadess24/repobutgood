@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T00:21:47.911Z",
+  "generated": "2026-12-03T05:43:49.473Z",
   "appVersion": "0.8",
   "languages": {},
   "hosts": {
@@ -54,7 +54,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "bc6bf8a64bb61151f91bbfa73c4aeed55912e7aa"
+      "commit": "e77a51173fa7a47ec7c2339c6c4dadea4a1c390f"
     },
     {
       "repo": "PoppingMangoSources/popmango-paperback-sources",
@@ -168,7 +168,7 @@
           "why": "18+ (in the NSFW repository)"
         }
       ],
-      "commit": "666ea90b57f1b16f7ebfe1ed61d98f25d002491d"
+      "commit": "f05867fd3428491a89722c009c7c03fd9f950d3d"
     },
     {
       "repo": "timkuel/PaperBackExtension",
@@ -1921,7 +1921,7 @@
           "why": "18+ (in the NSFW repository)"
         }
       ],
-      "commit": "a507702e8e8fe6a30c8325b52231209d23ad1c59"
+      "commit": "890d56a55b2f7aed4418502f93f27665517dee8c"
     },
     {
       "repo": "karrot0/KakarotExtension",
@@ -2174,7 +2174,7 @@
           "why": "already from Felii"
         }
       ],
-      "commit": "7138701fb445ba3a786a58c9d9fb55e7a085140b"
+      "commit": "5acc4721b909f8768adc4ed6604bac090bfbef85"
     },
     {
       "repo": "feliivk/felii-extensions",
@@ -2216,6 +2216,10 @@
           "why": "not English (in the Languages repository)"
         },
         {
+          "id": "RinkoComics",
+          "why": "already from PoppingMango"
+        },
+        {
           "id": "Topcur",
           "why": "not English (in the Languages repository)"
         },
@@ -2232,7 +2236,7 @@
           "why": "already from Felii"
         }
       ],
-      "commit": "bc6bf8a64bb61151f91bbfa73c4aeed55912e7aa"
+      "commit": "e77a51173fa7a47ec7c2339c6c4dadea4a1c390f"
     },
     {
       "repo": "xdKinso/kinso-extensions-v0.8",
