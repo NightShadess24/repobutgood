@@ -515,14 +515,14 @@ var _Sources = (() => {
       "use strict";
       Object.defineProperty(exports, "__esModule", { value: true });
       exports.BadgeColor = void 0;
-      var BadgeColor;
-      (function(BadgeColor2) {
-        BadgeColor2["BLUE"] = "default";
-        BadgeColor2["GREEN"] = "success";
-        BadgeColor2["GREY"] = "info";
-        BadgeColor2["YELLOW"] = "warning";
-        BadgeColor2["RED"] = "danger";
-      })(BadgeColor = exports.BadgeColor || (exports.BadgeColor = {}));
+      var BadgeColor2;
+      (function(BadgeColor3) {
+        BadgeColor3["BLUE"] = "default";
+        BadgeColor3["GREEN"] = "success";
+        BadgeColor3["GREY"] = "info";
+        BadgeColor3["YELLOW"] = "warning";
+        BadgeColor3["RED"] = "danger";
+      })(BadgeColor2 = exports.BadgeColor || (exports.BadgeColor = {}));
     }
   });
 
@@ -1459,11 +1459,11 @@ var _Sources = (() => {
     }
   });
 
-  // src/MangaReadOrg/MangaReadOrg.ts
-  var MangaReadOrg_exports = {};
-  __export(MangaReadOrg_exports, {
-    MangaReadOrg: () => MangaReadOrg,
-    MangaReadOrgInfo: () => MangaReadOrgInfo
+  // src/DarkScans/DarkScans.ts
+  var DarkScans_exports = {};
+  __export(DarkScans_exports, {
+    DarkScans: () => DarkScans,
+    DarkScansInfo: () => DarkScansInfo
   });
   var import_types3 = __toESM(require_lib());
 
@@ -17025,68 +17025,27 @@ Please go to the homepage of <${this.baseUrl}> and press the cloud icon.`);
     }
   };
 
-  // src/MangaReadOrg/MangaReadOrgParser.ts
-  var MangaReadOrgParser = class extends Parser3 {
-    constructor() {
-      super(...arguments);
-      this.parseDate = (date) => {
-        date = date.toUpperCase();
-        let time;
-        const number = Number((/\d*/.exec(date) ?? [])[0]);
-        if (date.includes("LESS THAN AN HOUR") || date.includes("JUST NOW")) {
-          time = new Date(Date.now());
-        } else if (date.includes("YEAR") || date.includes("YEARS")) {
-          time = new Date(Date.now() - number * 31556952e3);
-        } else if (date.includes("MONTH") || date.includes("MONTHS")) {
-          time = new Date(Date.now() - number * 2592e6);
-        } else if (date.includes("WEEK") || date.includes("WEEKS")) {
-          time = new Date(Date.now() - number * 6048e5);
-        } else if (date.includes("YESTERDAY")) {
-          time = new Date(Date.now() - 864e5);
-        } else if (date.includes("DAY") || date.includes("DAYS")) {
-          time = new Date(Date.now() - number * 864e5);
-        } else if (date.includes("HOUR") || date.includes("HOURS")) {
-          time = new Date(Date.now() - number * 36e5);
-        } else if (date.includes("MINUTE") || date.includes("MINUTES") || date.includes("MINS")) {
-          time = new Date(Date.now() - number * 6e4);
-        } else if (date.includes("SECOND") || date.includes("SECONDS")) {
-          time = new Date(Date.now() - number * 1e3);
-        } else if (date.includes(".")) {
-          const dateParts = date.split(".");
-          const year = parseInt(dateParts[2]);
-          const month = parseInt(dateParts[1]) - 1;
-          const day = parseInt(dateParts[0]);
-          time = new Date(year, month, day);
-        } else {
-          time = new Date(date);
-        }
-        return time;
-      };
-    }
-  };
-
-  // src/MangaReadOrg/MangaReadOrg.ts
-  var DOMAIN = "https://www.mangaread.org";
-  var MangaReadOrgInfo = {
-    version: getExportVersion("0.0.0"),
-    name: "MangaReadOrg",
+  // src/DarkScans/DarkScans.ts
+  var DOMAIN = "https://darkscans.net";
+  var DarkScansInfo = {
+    version: getExportVersion("0.0.1"),
+    name: "DarkScans",
     description: `Extension that pulls manga from ${DOMAIN}`,
     author: "Netsky",
     authorWebsite: "http://github.com/TheNetsky",
     icon: "icon.png",
-    contentRating: import_types3.ContentRating.EVERYONE,
+    contentRating: import_types3.ContentRating.MATURE,
     websiteBaseURL: DOMAIN,
     sourceTags: [],
     intents: import_types3.SourceIntents.MANGA_CHAPTERS | import_types3.SourceIntents.HOMEPAGE_SECTIONS | import_types3.SourceIntents.CLOUDFLARE_BYPASS_REQUIRED | import_types3.SourceIntents.SETTINGS_UI
   };
-  var MangaReadOrg = class extends Madara {
+  var DarkScans = class extends Madara {
     constructor() {
       super(...arguments);
       this.baseUrl = DOMAIN;
       this.chapterEndpoint = 1;
-      this.parser = new MangaReadOrgParser();
     }
   };
-  return __toCommonJS(MangaReadOrg_exports);
+  return __toCommonJS(DarkScans_exports);
 })();
 this.Sources = _Sources; if (typeof exports === 'object' && typeof module !== 'undefined') {module.exports.Sources = this.Sources;}
