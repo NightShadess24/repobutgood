@@ -1459,11 +1459,11 @@ var _Sources = (() => {
     }
   });
 
-  // src/LilyManga/LilyManga.ts
-  var LilyManga_exports = {};
-  __export(LilyManga_exports, {
-    LilyManga: () => LilyManga,
-    LilyMangaInfo: () => LilyMangaInfo
+  // src/UToon/UToon.ts
+  var UToon_exports = {};
+  __export(UToon_exports, {
+    UToon: () => UToon,
+    UToonInfo: () => UToonInfo
   });
   var import_types3 = __toESM(require_lib());
 
@@ -17025,11 +17025,11 @@ Please go to the homepage of <${this.baseUrl}> and press the cloud icon.`);
     }
   };
 
-  // src/LilyManga/LilyManga.ts
-  var DOMAIN = "https://lilymanga.net";
-  var LilyMangaInfo = {
+  // src/UToon/UToon.ts
+  var DOMAIN = "https://utoon.net";
+  var UToonInfo = {
     version: getExportVersion("0.0.0"),
-    name: "LilyManga",
+    name: "UToon",
     description: `Extension that pulls manga from ${DOMAIN}`,
     author: "Netsky",
     authorWebsite: "http://github.com/TheNetsky",
@@ -17039,13 +17039,13 @@ Please go to the homepage of <${this.baseUrl}> and press the cloud icon.`);
     sourceTags: [],
     intents: import_types3.SourceIntents.MANGA_CHAPTERS | import_types3.SourceIntents.HOMEPAGE_SECTIONS | import_types3.SourceIntents.CLOUDFLARE_BYPASS_REQUIRED | import_types3.SourceIntents.SETTINGS_UI
   };
-  var LilyManga = class extends Madara {
+  var UToon = class extends Madara {
     constructor() {
       super(...arguments);
       this.baseUrl = DOMAIN;
       this.chapterEndpoint = 1;
     }
   };
-  return __toCommonJS(LilyManga_exports);
+  return __toCommonJS(UToon_exports);
 })();
 this.Sources = _Sources; if (typeof exports === 'object' && typeof module !== 'undefined') {module.exports.Sources = this.Sources;}
