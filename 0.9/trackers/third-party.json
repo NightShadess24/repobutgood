@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T17:24:01.043Z",
+  "generated": "2026-12-08T17:04:32.844Z",
   "appVersion": "0.9",
   "languages": {},
   "hosts": {
@@ -535,7 +535,7 @@
           "why": "in the Stable repository"
         }
       ],
-      "commit": "401fb24756c8f2bd02e76878efbb8937babff26c"
+      "commit": "c1e579408510c7da59203b42a0fcb0f21208d0e4"
     },
     {
       "repo": "feliivk/felii-extensions",
@@ -597,7 +597,7 @@
           "why": "not English (in the Languages repository)"
         }
       ],
-      "commit": "e77a51173fa7a47ec7c2339c6c4dadea4a1c390f"
+      "commit": "66a515f0884708835450cf8281c5c3d1587e64db"
     },
     {
       "repo": "xdKinso/kinso-extensions-v0.8",
@@ -753,7 +753,7 @@
           "why": "already from Felii"
         }
       ],
-      "commit": "e77a51173fa7a47ec7c2339c6c4dadea4a1c390f"
+      "commit": "66a515f0884708835450cf8281c5c3d1587e64db"
     },
     {
       "repo": "PoppingMangoSources/popmango-paperback-sources",
