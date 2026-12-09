@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T17:04:32.844Z",
+  "generated": "2026-12-09T19:18:27.995Z",
   "appVersion": "0.9",
   "languages": {},
   "hosts": {
@@ -535,7 +535,7 @@
           "why": "in the Stable repository"
         }
       ],
-      "commit": "c1e579408510c7da59203b42a0fcb0f21208d0e4"
+      "commit": "f731dca0d1d167526b3382c8f9fbfeaa96e1dd9a"
     },
     {
       "repo": "feliivk/felii-extensions",
@@ -723,7 +723,7 @@
           "why": "already here"
         }
       ],
-      "commit": "7d2f97dfa9cc9cd4dbe011d8c6be84b4509f471f"
+      "commit": "db6f52604ab2d86a4c68da77aca4c67e23ccdac4"
     },
     {
       "repo": "feliivk/felii-extensions",
